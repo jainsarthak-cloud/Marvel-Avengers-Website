@@ -1,0 +1,237 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <img id="nav-left" src="Capture.PNG" alt="">
+        <div id="nav-right">
+            <h3>Comics</h3>
+            <h3>Characters</h3>
+            <h3>Movies</h3>
+            <h3>Book</h3>
+            <h3>More</h3>
+        </div>
+    </nav>
+
+    <div class="main">
+        <div id="image1">
+            <img id="img-1" src="https://i.pinimg.com/1200x/4d/48/1a/4d481a8902b7e308f5fe156cac881f48.jpg" alt="">
+            <div class="overlay"></div>
+            <h2 class="img1-h2">Spiderman</h2>
+        </div>
+            
+            
+            <img src="https://i.pinimg.com/736x/ef/9a/28/ef9a2897a0befa7bcee7815655c8367c.jpg" alt="img-2">
+            <div class="overlay"></div>
+            <img src="https://i.pinimg.com/736x/97/0b/85/970b85bbff95604844913989001f1773.jpg" alt="img-3">
+            <div class="overlay"></div>
+            <img src="https://i.pinimg.com/1200x/15/29/e9/1529e91804533acb6661175a4e9a70c5.jpg" alt="img-4">
+            <div class="overlay"></div>
+            <img src="https://i.pinimg.com/736x/67/66/d8/6766d850a328ad11a45216472577fe5a.jpg" alt="img-5">
+            <div class="overlay"></div>
+            <img src="https://i.pinimg.com/736x/5c/51/14/5c51143dfa833d4fdfc92d1cd79a2d71.jpg" alt="img-6">
+            <div class="overlay"></div>
+            <img src="https://i.pinimg.com/736x/00/07/4b/00074b8237792065051c71051bae6333.jpg" alt="img-7">
+            <div class="overlay"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html> -->
+
+
+
+
+
+
+
+
+
+
+<!-- Spider-Man quote hero — copy this into an HTML file -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Spider-Man Quote</title>
+<style>
+  /* ---------- Layout ---------- */
+  :root{
+    --bg:#070615;
+    --accent:#e33b3b; /* spider red */
+    --text:#f3f4f6;
+    --muted:rgba(243,244,246,.65);
+    --maxw:1100px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, Inter, system-ui, -apple-system, "Helvetica Neue", Arial;
+    background: radial-gradient(circle at 10% 10%, #0b0b14 0%, var(--bg) 45%), linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.65));
+    color:var(--text);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+  }
+
+  .hero {
+    width:100%;
+    max-width:var(--maxw);
+    text-align:center;
+    position:relative;
+    padding:48px 28px;
+    border-radius:14px;
+    overflow:hidden;
+  }
+
+  /* subtle film grain / vignette */
+  .hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:
+      radial-gradient(ellipse at center, rgba(0,0,0,0) 40%, rgba(0,0,0,.45) 100%);
+    mix-blend-mode:multiply;
+  }
+
+  /* ---------- Quote Box ---------- */
+  .quote-wrap{
+    position:relative;
+    display:inline-block;
+    padding:28px 36px;
+    border-radius:12px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    box-shadow: 0 10px 30px rgba(2,6,23,.6), inset 0 1px 0 rgba(255,255,255,0.02);
+  }
+
+  .label{
+    display:block;
+    font-size:13px;
+    color:var(--muted);
+    letter-spacing:1px;
+    margin-bottom:12px;
+    text-transform:uppercase;
+  }
+
+  /* main quote style */
+  .quote{
+    font-size: clamp(28px, 5vw, 48px);
+    line-height:1.02;
+    font-weight:700;
+    letter-spacing:.6px;
+    position:relative;
+    display:inline-block;
+    color:var(--text);
+  }
+
+  /* typewriter reveal mask */
+  .quote .text {
+    display:inline-block;
+    white-space:nowrap;
+    overflow:hidden;
+    border-right: .12em solid rgba(243,244,246,.8); /* caret */
+    box-decoration-break: clone;
+    animation:
+      typing 3s steps(36,end) 0.4s forwards,
+      blink-caret .8s step-end infinite 3.8s;
+  }
+
+  /* shimmer overlay */
+  .quote .text::after{
+    content:"";
+    position:absolute;
+    left:0; top:0;
+    height:100%; width:100%;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.07) 45%, rgba(255,255,255,0.18) 55%, transparent 100%);
+    transform: translateX(-120%);
+    animation: shimmer 1.8s linear 1.4s forwards;
+    pointer-events:none;
+    mix-blend-mode:screen;
+  }
+
+  /* attribution */
+  .by {
+    margin-top:14px;
+    display:block;
+    font-size:15px;
+    color:var(--muted);
+    letter-spacing:.2px;
+  }
+
+  /* small animated accent line */
+  .accent {
+    height:6px;
+    width:80px;
+    margin:18px auto 0;
+    border-radius:999px;
+    background:linear-gradient(90deg, rgba(255,255,255,0.06), var(--accent));
+    transform-origin:left center;
+    animation: pop-in .6s cubic-bezier(.2,.9,.3,1) .3s both;
+  }
+
+  /* ---------- Keyframes ---------- */
+  @keyframes typing {
+    from { width: 0; }
+    to   { width: 100%; }
+  }
+
+  @keyframes blink-caret {
+    50% { border-color: transparent; }
+  }
+
+  @keyframes shimmer {
+    from { transform: translateX(-120%); opacity:0;}
+    60%  { opacity:1; }
+    to   { transform: translateX(120%); opacity:0;}
+  }
+
+  @keyframes pop-in {
+    from { transform: scaleX(.2) translateY(8px); opacity:0; }
+    to   { transform: scaleX(1) translateY(0); opacity:1; }
+  }
+
+  /* glitch micro-bounce on load */
+  .quote-wrap { animation: micro-bounce .8s cubic-bezier(.2,.9,.3,1) .05s both; }
+  @keyframes micro-bounce {
+    0% { transform: translateY(8px) scale(.995); opacity:0; }
+    60% { transform: translateY(-6px) scale(1.002); opacity:1; }
+    100%{ transform: translateY(0) scale(1); }
+  }
+
+  /* prefers-reduced-motion safety */
+  @media (prefers-reduced-motion:reduce) {
+    .quote .text, .quote .text::after { animation:none; width:auto; border-right:none; }
+    .accent, .quote-wrap { animation:none; transform:none; }
+  }
+</style>
+</head>
+<body>
+  <section class="hero" aria-labelledby="spider-quote">
+    <div class="quote-wrap" role="region" aria-live="polite">
+      <span class="label">Famous Line</span>
+
+      <!-- Quote: change text inside .text to any phrase -->
+      <h1 id="spider-quote" class="quote">
+        <span class="text">“With great power comes great responsibility.”</span>
+      </h1>
+
+      <span class="by">— Uncle Ben</span>
+
+      <div class="accent" aria-hidden="true"></div>
+    </div>
+  </section>
+</body>
+</html>

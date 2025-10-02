@@ -1,0 +1,1186 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Courgette&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poiret+One&family=Racing+Sans+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Courgette&family=DM+Serif+Text:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Poiret+One&family=Racing+Sans+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Barrio&family=Courgette&family=DM+Serif+Text:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Poiret+One&family=Racing+Sans+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Barrio&family=Courgette&family=DM+Serif+Text:ital@0;1&family=Emblema+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Poiret+One&family=Racing+Sans+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Barrio&family=Courgette&family=DM+Serif+Text:ital@0;1&family=Emblema+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Poiret+One&family=Racing+Sans+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yrsa:ital,wght@0,300..700;1,300..700&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* GLOBAL RESETS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+body::-webkit-scrollbar {
+    width: 12px;
+}
+
+/* body::-webkit-scrollbar-track {
+    background: transparent;
+    backdrop-filter: blur(10px);
+
+} */
+
+body::-webkit-scrollbar-thumb {
+    background-color: rgb(94, 2, 2);
+    /* The color you specified */
+    border-radius: 6px;
+    /* Optional: adds rounded corners */
+}
+
+
+/* NAVIGATION BAR */
+nav {
+    height: 70px;
+    width: 100%;
+    background: linear-gradient(black 20%, #880808);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 5;
+    position: relative;
+    /* Changed from absolute/fixed to relative for flow */
+    border-bottom: 1px solid white;
+}
+
+#nav-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+    cursor: pointer;
+}
+
+#nav-right h3 {
+    font-family: "Roboto Condensed", sans-serif;
+    text-transform: uppercase;
+    color: whitesmoke;
+    letter-spacing: 5px;
+    font-weight: 300;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#nav-right h3:hover {
+    font-size: 22px;
+    color: #58c0f5;
+}
+
+#nav-left {
+    width: 110px;
+    height: 35px;
+}
+
+
+/* Page1 */
+
+.pg-1 {
+    position: relative;
+    /* height: calc(100% - 70px); */
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+.pg-1 video {
+    width: 100%;
+    height: 58%;
+    object-fit: cover;
+    /* keeps aspect ratio */
+    z-index: 1;
+    position: relative;
+    margin-top: 130px;
+    filter: brightness(115%);
+}
+
+.black-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0);
+    /* can change to black */
+    opacity: 0.3;
+    /* transparency if you want see-through effect */
+    z-index: 2;
+}
+
+.intro-image {
+    position: absolute;
+    height: 90%;
+    width: 100%;
+    opacity: 0.1;
+    z-index: 5;
+    top: 50%;
+    left: 50%;
+    transform: translate(-20%, -45%);
+    transition: opacity 1.5s ease;
+}
+
+.intro-image img {
+    object-fit: cover;
+}
+
+/* MAIN GALLERY CONTAINER */
+.main {
+    background: url(https://cdn.registerdisney.go.com/v4/asset/bundler/MARVEL/v4/images/v1/marvel-background-web.webp);
+    height: 100vh;
+    /* Fill remaining viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+    z-index: 1;
+    perspective: 1000px;
+    padding: 10px 0px;
+    border-top: 10px solid rgb(255, 255, 255);
+    border-bottom: 10px solid white;
+
+}
+
+/* SCROLLBAR HIDING (for some browsers) */
+.main ::-webkit-scrollbar {
+    display: none;
+}
+
+/* IMAGE CONTAINER (The Key to the Accordion Effect) */
+.image-container {
+    height: 100%;
+    /* 1. Sets the initial width for the accordion */
+    width: 10%;
+    /* 2. Sets the reference point for absolute positioning of overlay/title */
+    position: relative;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid white;
+    cursor: pointer;
+    overflow: hidden;
+
+    /* 3. Applies the transition for the accordion expansion */
+    transition: width 0.8s ease;
+    transform-style: preserve-3d;
+}
+
+
+/* ACCORDION EXPANSION ON HOVER */
+.image-container:hover {
+    width: 35%;
+}
+
+/* IMAGE STYLES (now fills its container) */
+.image-container img {
+    width: 100%;
+    /* Image now fills the container width */
+    height: 100%;
+    object-fit: cover;
+    opacity: 90%;
+    /* Removed redundant width transition here, it's on the container */
+    transition: transform 0.15s ease;
+}
+
+/* IMAGE VISUAL EFFECTS ON HOVER */
+.image-container:hover img {
+    filter: contrast(1.2) brightness(1.2);
+    opacity: 100%;
+}
+
+/* IMAGE OVERLAY */
+.overlay {
+    /* Positioned absolutely relative to .image-container */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    pointer-events: none;
+    /* Subtle radial gradient effect */
+    background: radial-gradient(circle at 50% 100%, rgba(255, 255, 255, 0.2), transparent 60%);
+}
+
+/* IMAGE TITLE TEXT */
+.img-title {
+    /* Universal title class */
+    /* Positioned absolutely relative to .image-container */
+    position: absolute;
+    color: white;
+    z-index: 10;
+
+    /* Centering logic */
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    font-weight: 900;
+    text-shadow: 7px 7px 10px black;
+    font-size: 50px;
+    text-transform: uppercase;
+
+    /* Hidden by default */
+    opacity: 0;
+    white-space: nowrap;
+    transition: opacity 0.4s ease;
+}
+
+/* TITLE REVEAL ON CONTAINER HOVER */
+.image-container:hover .img-title {
+    opacity: 1;
+}
+
+
+/* pgae-3 */
+.pg-3 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(255, 0, 0, 0.425));
+    border-bottom: 10px solid white;
+
+}
+
+.pg-3 img {
+    rotate: -90deg;
+    height: 50em;
+    width: 30em;
+    top: 50%;
+    left: 50%;
+    transform: translate(11%, 24.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    filter: brightness(1.8) contrast(1.1) saturate(1.2);
+}
+
+.glass-1 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -8%;
+    left: 14.5%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(129, 128, 128, 0.267));
+    backdrop-filter: blur(0.5px);
+    z-index: 99;
+    box-shadow: 15px -15px 40px rgb(0, 0, 0), inset 10px -10px 30px rgba(114, 114, 114, 0.507);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-1:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 23%;
+    left: 67%;
+    /* background-color: blue; */
+
+}
+
+.spidey-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 5rem;
+    animation: none;
+    font-weight: 100;
+    color: red;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.spidey-title:hover {
+    font-size: 5.2rem;
+    color: rgb(131, 0, 0);
+    cursor: pointer;
+}
+
+.sub-box-1 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(245, 245, 245);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+
+/* Pgae-4 */
+
+.pg-4 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(0, 26, 255, 0.425));
+    border-bottom: 10px solid white;
+}
+
+.pg-4 .pg-4-img {
+    /* rotate: -90deg; */
+    height: 30em;
+    width: 50em;
+    top: 50%;
+    left: 50%;
+    transform: translate(64.3%, 24.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    filter: brightness(1.1) contrast(1.1) saturate(1.5);
+}
+
+.glass-2 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -6.5%;
+    left: 49.8%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(59, 59, 59, 0.438));
+    backdrop-filter: blur(0.5px);
+    z-index: 99;
+    box-shadow: 20px -20px 40px rgb(0, 0, 0), inset 10px -10px 30px rgba(41, 41, 41, 0.637);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-2:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: rgb(255, 255, 255);
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 23%;
+    left: 1%;
+    /* background-color: blue; */
+
+}
+
+.captain-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 4rem;
+    animation: none;
+    font-weight: 100;
+    color: rgb(48, 9, 218);
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.captain-title:hover {
+    font-size: 4.1rem;
+    color: rgb(14, 1, 73);
+    cursor: pointer;
+}
+
+.sub-box-2 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(238, 238, 238);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+/* page-5 */
+.pg-5 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(255, 255, 255, 0.171));
+    border-bottom: 10px solid white;
+
+}
+
+.pg-5 img {
+    rotate: -90deg;
+    height: 50em;
+    width: 30em;
+    top: 50%;
+    left: 50%;
+    transform: translate(11%, 24.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    filter: brightness(1.2) contrast(1.2) saturate(1.5);
+}
+
+.glass-3 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -8%;
+    left: 14.5%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(129, 128, 128, 0.267));
+    backdrop-filter: blur(0.7px);
+    z-index: 99;
+    box-shadow: 15px -15px 40px rgb(0, 0, 0), inset 10px -10px 30px rgba(87, 87, 87, 0.726);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-3:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 21%;
+    left: 67%;
+    width: 30%;
+    /* background-color: blue; */
+
+}
+
+.thor-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 5rem;
+    animation: none;
+    font-weight: 100;
+    color: rgb(121, 121, 121);
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.thor-title:hover {
+    font-size: 5.4rem;
+    color: rgb(32, 32, 32);
+    cursor: pointer;
+}
+
+.sub-box-1 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(245, 245, 245);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+
+/* page-6 */
+
+.pg-6 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(255, 94, 0, 0.425));
+    border-bottom: 10px solid white;
+}
+
+.pg-6-img {
+    rotate: -90deg;
+    height: 50em;
+    width: 30em;
+    top: 50%;
+    left: 50%;
+    transform: translate(8.8%, 84.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    filter: brightness(1.1) contrast(1.1) saturate(1.5);
+}
+
+.glass-4 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -6.5%;
+    left: 49.8%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(59, 59, 59, 0.438));
+    backdrop-filter: blur(0.5px);
+    z-index: 99;
+    box-shadow: 25px -25px 30px rgb(0, 0, 0), inset 10px -10px 30px rgba(255, 255, 255, 0.445);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-4:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-4 {
+    width: 30%;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: rgb(255, 255, 255);
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    /* background-color: blue; */
+
+}
+
+.ironman-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 4rem;
+    animation: none;
+    font-weight: 100;
+    color: rgb(255, 102, 0);
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.ironman-title:hover {
+    font-size: 4.4rem;
+    color: rgb(148, 59, 0);
+    cursor: pointer;
+}
+
+.sub-box-4 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(238, 238, 238);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+/* page-7 */
+
+.pg-7 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(4, 160, 17, 0.568));
+    border-bottom: 10px solid white;
+
+}
+
+.pg-7 img {
+    /* rotate: -90deg; */
+    height: 30em;
+    width: 50em;
+    top: 50%;
+    left: 50%;
+    transform: translate(4.5%, 22.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    /* filter: brightness(1.8) contrast(1.1) saturate(1.2); */
+}
+
+.glass-5 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -8%;
+    left: 14.5%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(129, 128, 128, 0.267));
+    backdrop-filter: blur(0.5px);
+    z-index: 99;
+    box-shadow: 15px -15px 40px rgb(0, 0, 0), inset 10px -10px 30px rgba(114, 114, 114, 0.507);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-5:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-5 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 22%;
+    left: 67%;
+    width: 30%;
+    /* background-color: blue; */
+
+}
+
+.hulk-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 5rem;
+    animation: none;
+    font-weight: 100;
+    color: rgb(0, 255, 0);
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.hulk-title:hover {
+    font-size: 5.5rem;
+    color: rgb(0, 124, 0);
+    cursor: pointer;
+}
+
+.sub-box-5 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(245, 245, 245);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+
+/* page-8 */
+
+.pg-8 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(255, 230, 0, 0.589));
+    border-bottom: 10px solid white;
+}
+
+.pg-8-img {
+    rotate: -90deg;
+    height: 50em;
+    width: 30em;
+    top: 50%;
+    left: 50%;
+    transform: translate(8.8%, 84.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    filter: brightness(1.1) contrast(1.2) saturate(1.2);
+}
+
+.glass-6 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -6.5%;
+    left: 49.8%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(59, 59, 59, 0.438));
+    backdrop-filter: blur(0.5px);
+    z-index: 99;
+    box-shadow: 25px -25px 30px rgb(0, 0, 0), inset 10px -10px 30px rgba(255, 255, 255, 0.445);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-6:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-6 {
+    width: 30%;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: rgb(255, 255, 255);
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    /* background-color: blue; */
+
+}
+
+.dr-strange-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 3rem;
+    animation: none;
+    font-weight: 100;
+    color: rgb(255, 187, 0);
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.dr-strange-title:hover {
+    font-size: 3.2rem;
+    color: rgb(136, 100, 0);
+    cursor: pointer;
+}
+
+.sub-box-6 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(238, 238, 238);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+
+
+.pg-9 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    background: linear-gradient(rgb(0, 0, 0) 10%, rgba(195, 0, 255, 0.432));
+    border-bottom: 10px solid white;
+
+}
+
+.pg-9 img {
+    rotate: -90deg;
+    height: 50em;
+    width: 30em;
+    top: 50%;
+    left: 50%;
+    transform: translate(11%, 24.5%);
+    object-fit: cover;
+    border-radius: 15px;
+    filter: brightness(1.1) contrast(1) saturate(1.1);
+}
+
+.glass-7 {
+    position: absolute;
+    rotate: 90deg;
+    height: 50em;
+    width: 30em;
+    top: -8%;
+    left: 14.5%;
+    /* transform: translate(10%,30%); */
+    border: 1px solid rgb(97, 96, 96);
+    border-radius: 15px;
+    background: linear-gradient(transparent, rgba(105, 105, 105, 0.692));
+    backdrop-filter: blur(0.7px);
+    z-index: 99;
+    box-shadow: 20px -20px 40px rgb(0, 0, 0), inset 10px -10px 30px rgba(255, 255, 255, 0.726);
+    cursor: pointer;
+    transition: box-shadow 1s ease;
+}
+
+.glass-7:hover {
+    box-shadow: 15px -15px 40px rgb(114, 114, 114, 0.507), inset 10px -10px 30px rgba(0, 0, 0);
+}
+
+.box-7 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    animation: glitch 1s infinite;
+    position: absolute;
+    top: 29%;
+    left: 67%;
+    width: 32%;
+    /* background-color: blue; */
+
+}
+
+.blackpanther-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 3.5rem;
+    animation: none;
+    font-weight: 100;
+    color: rgb(195, 0, 255);
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    transition: font-size 0.5s ease;
+}
+
+.blackpanther-title:hover {
+    font-size: 3.8rem;
+    color: rgb(91, 0, 119);
+    cursor: pointer;
+}
+
+.sub-box-7 {
+    position: absolute;
+    font-family: "Barrio", system-ui;
+    font-weight: 100;
+    /* color: rgb(95, 95, 95); */
+    color: rgb(245, 245, 245);
+}
+
+@keyframes glitch {
+    0% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    20% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    40% {
+        text-shadow: 2px 0 rgb(255, 0, 0), -2px 0 cyan;
+    }
+
+    60% {
+        text-shadow: -2px 0 rgb(255, 0, 0), 2px 0 cyan;
+    }
+
+    100% {
+        text-shadow: 2px 2px 8px black;
+    }
+}
+
+
+
+
+
+
+
+
+/* Footer */
+#footer {
+    position: relative;
+    height: 380px;
+    width: 100%;
+    background-color: rgb(19, 19, 19);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px;
+    overflow: hidden;
+}
+
+.sections {
+    height: 300px;
+    width: 200px;
+    /* background-color: rgb(8, 8, 71); */
+}
+
+#section-1 {
+    position: relative;
+    cursor: pointer;
+}
+
+#section-1 img {
+    position: absolute;
+    height: 45%;
+    width: 45%;
+    object-fit: cover;
+    top: 15%;
+    left: 15%;
+}
+
+#section-2 {
+    position: relative;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 30px;
+    left: -3%;
+
+}
+
+#section-2 h2:hover {
+    color: gray;
+    cursor: pointer;
+}
+
+#section-2 h2 {
+    font-family: "Zalando Sans", sans-serif;
+    font-weight: 600;
+}
+
+.content-2 {
+    /* background-color: red; */
+    position: absolute;
+    top: 14%;
+}
+
+
+#section-3 {
+    position: relative;
+    color: white;
+    font-size: 9px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 30px;
+    left: -6%;
+}
+
+#section-3 h2 {
+    font-family: "Zalando Sans", sans-serif;
+    font-weight: 400;
+}
+
+#section-3 h2:hover {
+    color: gray;
+    cursor: pointer;
+}
+
+.content-3 {
+    /* background-color: red; */
+    position: absolute;
+    top: 13%;
+}
+
+
+
+#section-4 {
+    width: 30%;
+    position: relative;
+    color: white;
+    font-size: 9px;
+    display: flex;
+    left: -3%;
+    align-items: center;
+    top: -15%;
+    gap: 35px;
+    cursor: pointer;
+}
+
+#section-4 img {
+    height: 26%;
+    width: 15%;
+}
+
+.bold {
+    font-family: "Zalando Sans", sans-serif;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.light {
+    font-weight: 100;
+    color: gray;
+    font-size: 15px;
+    font-family: "Zalando Sans", sans-serif;
+    /* letter-spacing: 5px; */
+}
+
+#section-5 {
+    width: 20%;
+    position: relative;
+    color: white;
+    font-size: 9px;
+    top: 12%;
+    font-family: "Zalando Sans", sans-serif;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.line-1 {
+    margin-top: 20px;
+    font-size: 22px;
+    color: rgb(141, 141, 141);
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.line-1 i:hover {
+    color: white;
+}
+
+.line-2 {
+    margin-top: 20px;
+    font-size: 22px;
+    color: rgb(141, 141, 141);
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.line-2 i:hover {
+    color: white;
+}
+
+.section-last {
+    position: absolute;
+    top: 85%;
+    /* background-color: #880808; */
+    height: 20px;
+    width: 100%;
+    left: 0%;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section-last h2 {
+    font-size: 12px;
+    font-weight: 100;
+    color: gray;
+    text-decoration: none;
+}
+
+.section-last h2:hover {
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+}
